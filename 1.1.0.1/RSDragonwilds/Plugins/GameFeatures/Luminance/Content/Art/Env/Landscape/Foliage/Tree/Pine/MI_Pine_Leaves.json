@@ -1,0 +1,40 @@
+{
+  "Textures": {
+    "BaseColor": "RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/T_Pine_01_BC.T_Pine_01_BC",
+    "Normal": "RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/T_Pine_01_NR.T_Pine_01_NR",
+    "PM_Normals": "RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/T_Pine_01_NR.T_Pine_01_NR",
+    "Subsurface Color": "RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/T_Pine_01_SS.T_Pine_01_SS"
+  },
+  "Parameters": {
+    "Colors": {},
+    "Scalars": {
+      "Blend Range": 200.0,
+      "RandomColor_UsePivotForSampling": 1.0,
+      "RandomColor_Noise Scale": 3.0,
+      "RandomColor_HueShift_1": 0.034,
+      "RandomColor_HueShift_2": 0.01,
+      "RandomColor_HueShift_3": 0.049,
+      "RandomColorVariation_Amount": 0.1,
+      "HalfLambert": 1.3,
+      "Wetness Roughness": 0.752801,
+      "Wetness Specular": 0.148402,
+      "Basecolor Multiply": 0.5,
+      "TreeWindMaxIntensity": 0.2,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "RandomColorVariation": true,
+      "AO from VertexCol Red": false
+    },
+    "Properties": {
+      "BasePropertyOverrides": {
+        "TwoSided": true,
+        "DitheredLODTransition": true,
+        "BlendMode": "EBlendMode::BLEND_Masked",
+        "ShadingModel": "EMaterialShadingModel::MSM_TwoSidedFoliage",
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "ArchiveSource": "E:/Github/RSDWArchive/1.1.0.1/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/MI_Pine_Leaves.json"
+}

@@ -1,0 +1,68 @@
+{
+  "Textures": {
+    "BaseColor": "RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/T_Pine_01_BC.T_Pine_01_BC",
+    "Edge Noise Texture": "RSDragonwilds/Content/Art/Env/Landscape/Ground/Noises/T_Moss_Noise_0.T_Moss_Noise_0",
+    "Moss_BC": "RSDragonwilds/Content/Art/Env/Landscape/Ground/Moss/T_Moss_Generic_BC.T_Moss_Generic_BC",
+    "Moss_Normal": "RSDragonwilds/Content/Art/Env/Landscape/Ground/Moss/T_Moss_03_N.T_Moss_03_N",
+    "Noise Mask": "RSDragonwilds/Content/Art/Env/Landscape/Ground/Moss/T_Moss_Noise_O.T_Moss_Noise_O",
+    "Normal": "RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/T_Pine_01_NR.T_Pine_01_NR",
+    "PM_Normals": "RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/T_Pine_01_NR.T_Pine_01_NR"
+  },
+  "Parameters": {
+    "Colors": {
+      "Moss_textures_size": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "FFFFFF"
+      },
+      "Edge Noise Texture Size": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 4.0,
+        "Hex": "FFFFFF"
+      },
+      "Noise_Texture_Size": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "FFFFFF"
+      },
+      "Moss Tint": {
+        "R": 0.121682,
+        "G": 0.25,
+        "B": 0.039062,
+        "A": 1.0,
+        "Hex": "628937"
+      }
+    },
+    "Scalars": {
+      "Roughness Clamp Max": 0.95,
+      "Wetness Roughness": 0.374,
+      "Wetness Specular": 0.3,
+      "Height Gradient": 0.386038,
+      "Height Gradient Contrast": 53.05232,
+      "Height Gradient Intensity": 1.441532,
+      "NoiseMask Intensity": 1.973965,
+      "TreeWindMaxIntensity": 0.2,
+      "RefractionDepthBias": 0.0
+    },
+    "Switches": {
+      "HasWind": true,
+      "AO from VertexCol Red": false,
+      "Enable Moss": true,
+      "Edge Noise?": true,
+      "Noise mask?": true
+    },
+    "Properties": {
+      "BasePropertyOverrides": {
+        "DitheredLODTransition": true,
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "ArchiveSource": "E:/Github/RSDWArchive/1.1.0.1/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Env/Landscape/Foliage/Tree/Pine/MI_Pine_Trunk.json"
+}
