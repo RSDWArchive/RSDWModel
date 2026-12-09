@@ -1,0 +1,397 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Songstone_02_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Songstone_02",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Songstone_02v1",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Songstone_02v2",
+      "normalTexture": {
+        "index": 4
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 5
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.800000011920929
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Songstone_02_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "COLOR_0": 3,
+            "COLOR_1": 4
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "COLOR_0": 3,
+                "COLOR_1": 4
+              }
+            }
+          },
+          "indices": 5,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 6,
+            "NORMAL": 7,
+            "TEXCOORD_0": 8,
+            "COLOR_0": 9,
+            "COLOR_1": 10
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "COLOR_0": 3,
+                "COLOR_1": 4
+              }
+            }
+          },
+          "indices": 11,
+          "material": 1,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13,
+            "TEXCOORD_0": 14,
+            "COLOR_0": 15,
+            "COLOR_1": 16
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "COLOR_0": 3,
+                "COLOR_1": 4
+              }
+            }
+          },
+          "indices": 17,
+          "material": 2,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 4
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 5
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "ed6f9835ad6a753302d6b5fe.webp",
+      "uri": "../../../textures/webp_1024/ed6f9835ad6a753302d6b5fe.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "c9404e1add821489269dae64.webp",
+      "uri": "../../../textures/webp_1024/c9404e1add821489269dae64.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "0af06122a3527fca4dc84bad.webp",
+      "uri": "../../../textures/webp_1024/0af06122a3527fca4dc84bad.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "e800ecb2eef54afcd3492a05.webp",
+      "uri": "../../../textures/webp_1024/e800ecb2eef54afcd3492a05.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "5fdec9144ad9d1bdbcf3c5d6.webp",
+      "uri": "../../../textures/webp_1024/5fdec9144ad9d1bdbcf3c5d6.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "2b9b565bb959650c0442c8e8.webp",
+      "uri": "../../../textures/webp_1024/2b9b565bb959650c0442c8e8.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 1574,
+      "max": [
+        1.3115592002868652,
+        2.135481595993042,
+        1.3677898645401
+      ],
+      "min": [
+        -1.3741388320922852,
+        -0.12076856940984726,
+        -1.3242897987365723
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1574,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1574,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5121,
+      "count": 1574,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 1574,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 7515,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 4202,
+      "max": [
+        1.3035045862197876,
+        2.415473461151123,
+        1.4261598587036133
+      ],
+      "min": [
+        -0.8591412305831909,
+        -0.20489490032196045,
+        -1.3535315990447998
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5121,
+      "count": 4202,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 4202,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 19923,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 992,
+      "max": [
+        1.2148699760437012,
+        1.5947601795196533,
+        1.239025592803955
+      ],
+      "min": [
+        -0.8955535888671875,
+        0.09225892275571823,
+        -1.2597404718399048
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 992,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 992,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5121,
+      "count": 992,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 992,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 2004,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 14031,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 34913,
+      "byteOffset": 14032
+    },
+    {
+      "buffer": 0,
+      "byteLength": 8905,
+      "byteOffset": 48948
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 57856,
+      "uri": "model.bin"
+    }
+  ]
+}

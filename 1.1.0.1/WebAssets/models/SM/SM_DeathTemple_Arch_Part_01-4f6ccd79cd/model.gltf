@@ -1,0 +1,446 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_DeathTemple_Arch_Part_01_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Brickwall_FH_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_SaradominTemple_Trim_Building_01",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_SaradominTemple_Column_Trim_FH_01",
+      "normalTexture": {
+        "index": 4
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 5
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Stonewall_FH_01",
+      "normalTexture": {
+        "index": 6
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 7
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_DeathTemple_Arch_Part_01_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 7,
+          "material": 1,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 11,
+          "material": 2,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13,
+            "TEXCOORD_0": 14
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 15,
+          "material": 3,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 4
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 5
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 6
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 7
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "141ea7b8f71b84bfc4bd4a1c.webp",
+      "uri": "../../../textures/webp_1024/141ea7b8f71b84bfc4bd4a1c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "87e2f82e9f73529c9b2efe2d.webp",
+      "uri": "../../../textures/webp_1024/87e2f82e9f73529c9b2efe2d.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "f569016712a4e255d43c722c.webp",
+      "uri": "../../../textures/webp_1024/f569016712a4e255d43c722c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "5a5f9a081e4d6ce4e8732cc1.webp",
+      "uri": "../../../textures/webp_1024/5a5f9a081e4d6ce4e8732cc1.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "46d370dd4b2be82acc730f01.webp",
+      "uri": "../../../textures/webp_1024/46d370dd4b2be82acc730f01.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "7c732f1af95624b8b4507436.webp",
+      "uri": "../../../textures/webp_1024/7c732f1af95624b8b4507436.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "510f2557f3db2ad4dcbba1ed.webp",
+      "uri": "../../../textures/webp_1024/510f2557f3db2ad4dcbba1ed.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "15f5d61b4e953dfc7bcf94b8.webp",
+      "uri": "../../../textures/webp_1024/15f5d61b4e953dfc7bcf94b8.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 83,
+      "max": [
+        2.559130907058716,
+        7.849618434906006,
+        1.2354389429092407
+      ],
+      "min": [
+        -0.14373168349266052,
+        -1.9602059353474033e-07,
+        -1.244655728340149
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 83,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 83,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 348,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 613,
+      "max": [
+        2.277763843536377,
+        6.866931915283203,
+        0.8206540942192078
+      ],
+      "min": [
+        0.3168871998786926,
+        1.6702510118484497,
+        -0.8632315993309021
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 613,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 613,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 2814,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 3045,
+      "max": [
+        2.78936767578125,
+        8.131016731262207,
+        2.1523187160491943
+      ],
+      "min": [
+        -0.4357073903083801,
+        -3.4441848129063146e-07,
+        -2.114025592803955
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 3045,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 3045,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 12132,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 162,
+      "max": [
+        0.7136018872261047,
+        1.8935215473175049,
+        2.130080461502075
+      ],
+      "min": [
+        -0.4112170338630676,
+        0.3193438649177551,
+        -2.0920069217681885
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 162,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 162,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 744,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 995,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 4964,
+      "byteOffset": 996
+    },
+    {
+      "buffer": 0,
+      "byteLength": 24221,
+      "byteOffset": 5960
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1483,
+      "byteOffset": 30184
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 31668,
+      "uri": "model.bin"
+    }
+  ]
+}

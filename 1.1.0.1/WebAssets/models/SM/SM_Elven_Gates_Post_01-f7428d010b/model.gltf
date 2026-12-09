@@ -1,0 +1,252 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Elven_Gates_Post_01_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_LU_WoodTrim",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Tier5_Palisade_Trim_Emissive",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Elven_Gates_Post_01_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 7,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "3323b3ce6329f586154eadb1.webp",
+      "uri": "../../../textures/webp_1024/3323b3ce6329f586154eadb1.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "e230a6b0b6fb1b057de5a2ee.webp",
+      "uri": "../../../textures/webp_1024/e230a6b0b6fb1b057de5a2ee.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "604114eee8a11cbf341fed19.webp",
+      "uri": "../../../textures/webp_1024/604114eee8a11cbf341fed19.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "15536808998d7d6130591f33.webp",
+      "uri": "../../../textures/webp_1024/15536808998d7d6130591f33.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 2191,
+      "max": [
+        0.497911274433136,
+        8.11879825592041,
+        0.40962523221969604
+      ],
+      "min": [
+        -1.937330722808838,
+        -0.5539038777351379,
+        -0.4096267819404602
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2191,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2191,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 10113,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 205,
+      "max": [
+        -1.3344182968139648,
+        7.100088119506836,
+        0.27470099925994873
+      ],
+      "min": [
+        -1.905442237854004,
+        5.825936317443848,
+        -0.25136101245880127
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 205,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 205,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 960,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 15550,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 2258,
+      "byteOffset": 15552
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 17812,
+      "uri": "model.bin"
+    }
+  ]
+}

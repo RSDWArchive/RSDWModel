@@ -1,0 +1,434 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        12
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "string_aimer_C0_0_jnt",
+      "rotation": [
+        0.9173210263252258,
+        -4.508675832260867e-25,
+        0.39814841747283936,
+        1.1271689580652168e-25
+      ],
+      "translation": [
+        0.19949087500572205,
+        -9.796800935044469e-17,
+        2.9802322387695312e-08
+      ]
+    },
+    {
+      "children": [
+        0
+      ],
+      "name": "bow_arm_C0_2_jnt",
+      "rotation": [
+        -2.899206413295837e-24,
+        -0.052993085235357285,
+        0,
+        0.9985948801040649
+      ],
+      "scale": [
+        0.9999998807907104,
+        1,
+        0.9999998807907104
+      ],
+      "translation": [
+        0.2198294848203659,
+        -6.895048699230488e-17,
+        1.4901161193847656e-08
+      ]
+    },
+    {
+      "children": [
+        1
+      ],
+      "name": "bow_arm_C0_1_jnt",
+      "rotation": [
+        -3.5948718828197175e-24,
+        -0.39097610116004944,
+        2.246794384420451e-24,
+        0.920400857925415
+      ],
+      "scale": [
+        0.9999998807907104,
+        1,
+        0.9999998807907104
+      ],
+      "translation": [
+        0.25478774309158325,
+        3.725290298461914e-09,
+        1.4901161193847656e-08
+      ]
+    },
+    {
+      "children": [
+        2
+      ],
+      "name": "bow_arm_C0_0_jnt",
+      "rotation": [
+        -0.5940670371055603,
+        7.275221570504349e-17,
+        -0.8044155836105347,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0.12999999523162842
+      ]
+    },
+    {
+      "name": "bow_string_C0_jnt",
+      "translation": [
+        0.15520353615283966,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "arrow_C0_0_jnt",
+      "translation": [
+        0.15520353615283966,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "string_aimer_C1_0_jnt",
+      "rotation": [
+        0.9297435283660889,
+        8.539810771241669e-25,
+        -0.36820778250694275,
+        5.028548973867355e-25
+      ],
+      "translation": [
+        0.19971585273742676,
+        -7.491699998635408e-24,
+        0
+      ]
+    },
+    {
+      "children": [
+        6
+      ],
+      "name": "bow_arm_C1_2_jnt",
+      "rotation": [
+        -2.361227730623169e-24,
+        -0.05417116358876228,
+        -1.9578683586416927e-24,
+        0.9985316395759583
+      ],
+      "translation": [
+        0.2198294699192047,
+        -1.4236387374210873e-24,
+        -7.450580596923828e-09
+      ]
+    },
+    {
+      "children": [
+        7
+      ],
+      "name": "bow_arm_C1_1_jnt",
+      "rotation": [
+        8.68024181743685e-25,
+        -0.3909761905670166,
+        -2.02092457459395e-24,
+        0.9204007983207703
+      ],
+      "scale": [
+        0.9999998807907104,
+        1,
+        0.9999998807907104
+      ],
+      "translation": [
+        0.2547878623008728,
+        -1.0232314801621744e-26,
+        -1.1175870895385742e-08
+      ]
+    },
+    {
+      "children": [
+        8
+      ],
+      "name": "bow_arm_C1_0_jnt",
+      "rotation": [
+        9.635007715951547e-17,
+        0.8046554923057556,
+        -7.109513471008336e-17,
+        0.5937420129776001
+      ],
+      "translation": [
+        4.647640003082294e-18,
+        0,
+        -0.12999999523162842
+      ]
+    },
+    {
+      "children": [
+        3,
+        4,
+        5,
+        9
+      ],
+      "name": "prop_plug_C0_0_jnt",
+      "rotation": [
+        -0.7071067690849304,
+        0,
+        0,
+        0.7071067690849304
+      ]
+    },
+    {
+      "mesh": 0,
+      "name": "SK_Longbow_Elven_2H_01_LOD0",
+      "skin": 0
+    },
+    {
+      "children": [
+        11,
+        10
+      ],
+      "name": "SK_Longbow_Elven_2H_01_LOD0_Skeleton"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "emissiveTexture": {
+        "index": 0
+      },
+      "name": "MI_Longbow_Elven_2H_01",
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicRoughnessTexture": {
+          "index": 3
+        }
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SK_Longbow_Elven_2H_01_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "COLOR_0": 3,
+            "COLOR_1": 4,
+            "JOINTS_0": 5,
+            "WEIGHTS_0": 6
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "COLOR_0": 3,
+                "COLOR_1": 4,
+                "JOINTS_0": 5,
+                "WEIGHTS_0": 6
+              }
+            }
+          },
+          "indices": 7,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      },
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "0fe36b8aa2571bfc25b935f3.webp",
+      "uri": "../../../textures/webp_1024/0fe36b8aa2571bfc25b935f3.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "c94e028cca79f4c87a555ad9.webp",
+      "uri": "../../../textures/webp_1024/c94e028cca79f4c87a555ad9.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "f6086c3c310d219831a175de.webp",
+      "uri": "../../../textures/webp_1024/f6086c3c310d219831a175de.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "9d968cd070ea091fac3fbe3f.webp",
+      "uri": "../../../textures/webp_1024/9d968cd070ea091fac3fbe3f.webp"
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 8,
+      "joints": [
+        10,
+        3,
+        2,
+        1,
+        0,
+        4,
+        5,
+        9,
+        8,
+        7,
+        6
+      ],
+      "name": "SK_Longbow_Elven_2H_01_LOD0_Skeleton"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 8179,
+      "max": [
+        0.2036270946264267,
+        1.077641487121582,
+        0.1175919622182846
+      ],
+      "min": [
+        -0.20957572758197784,
+        -1.077897071838379,
+        -0.14780063927173615
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 8179,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 8179,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5121,
+      "count": 8179,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 8179,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5121,
+      "count": 8179,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5126,
+      "count": 8179,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 31398,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 11,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 72624,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 704,
+      "byteOffset": 72624
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 73328,
+      "uri": "model.bin"
+    }
+  ]
+}

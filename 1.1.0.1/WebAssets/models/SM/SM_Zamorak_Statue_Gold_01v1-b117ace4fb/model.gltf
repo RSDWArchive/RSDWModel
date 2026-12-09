@@ -1,0 +1,446 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Zamorak_Statue_Gold_01v1_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Zamorak_Statue_Gold_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Zamorak_Statue_Gold_02",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Zamorak_Statue_Gold_03",
+      "normalTexture": {
+        "index": 4
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 5
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Zamorak_Statue_Gold_04",
+      "normalTexture": {
+        "index": 6
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 7
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Zamorak_Statue_Gold_01v1_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 7,
+          "material": 1,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 11,
+          "material": 2,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13,
+            "TEXCOORD_0": 14
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 15,
+          "material": 3,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 4
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 5
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 6
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 7
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "6b712d16d440b49870813d48.webp",
+      "uri": "../../../textures/webp_1024/6b712d16d440b49870813d48.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "79f62fff21b24d942fb431e1.webp",
+      "uri": "../../../textures/webp_1024/79f62fff21b24d942fb431e1.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "8ebeb306cf7884b1a59afc94.webp",
+      "uri": "../../../textures/webp_1024/8ebeb306cf7884b1a59afc94.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "267c21ee3e96bdbe9fc1ba6c.webp",
+      "uri": "../../../textures/webp_1024/267c21ee3e96bdbe9fc1ba6c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "8e7d313561c58c431b9495e4.webp",
+      "uri": "../../../textures/webp_1024/8e7d313561c58c431b9495e4.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "2496e2951e5991d2451991de.webp",
+      "uri": "../../../textures/webp_1024/2496e2951e5991d2451991de.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "34e0822743c0910eafbcb5a4.webp",
+      "uri": "../../../textures/webp_1024/34e0822743c0910eafbcb5a4.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "dba2c10a40cd95f046fceffd.webp",
+      "uri": "../../../textures/webp_1024/dba2c10a40cd95f046fceffd.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 6899,
+      "max": [
+        0.44491153955459595,
+        0.2703225910663605,
+        0.44495314359664917
+      ],
+      "min": [
+        -0.44491153955459595,
+        -0.014214961789548397,
+        -0.44494563341140747
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 6899,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 6899,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 22104,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 2830,
+      "max": [
+        0.2889613211154938,
+        1.163297176361084,
+        0.14166371524333954
+      ],
+      "min": [
+        -0.21999450027942657,
+        0.2913229763507843,
+        -0.2433331161737442
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2830,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2830,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 10623,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 8841,
+      "max": [
+        0.3582618832588196,
+        1.6886311769485474,
+        0.235633984208107
+      ],
+      "min": [
+        -0.4359210133552551,
+        0.25813183188438416,
+        -0.18750017881393433
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 8841,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 8841,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 32154,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 2350,
+      "max": [
+        0.34032657742500305,
+        1.4909045696258545,
+        0.14609137177467346
+      ],
+      "min": [
+        -0.3516463339328766,
+        1.0905176401138306,
+        -0.16694679856300354
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2350,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2350,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 7554,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 58476,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 24422,
+      "byteOffset": 58476
+    },
+    {
+      "buffer": 0,
+      "byteLength": 69371,
+      "byteOffset": 82900
+    },
+    {
+      "buffer": 0,
+      "byteLength": 20384,
+      "byteOffset": 152272
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 172656,
+      "uri": "model.bin"
+    }
+  ]
+}

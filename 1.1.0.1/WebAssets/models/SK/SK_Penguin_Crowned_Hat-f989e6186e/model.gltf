@@ -1,0 +1,470 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        8
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "head",
+      "rotation": [
+        -6.361314586200706e-09,
+        3.9509626681422105e-09,
+        0.14148233830928802,
+        0.9899408221244812
+      ],
+      "scale": [
+        0.9999999403953552,
+        0.9999998807907104,
+        1
+      ],
+      "translation": [
+        0.09737416356801987,
+        -0.005306649953126907,
+        -6.501346572207467e-09
+      ]
+    },
+    {
+      "children": [
+        0
+      ],
+      "name": "neck_01",
+      "rotation": [
+        1.154628392896484e-08,
+        -2.7605908670125245e-09,
+        -0.21442745625972748,
+        0.9767398834228516
+      ],
+      "translation": [
+        0.16562452912330627,
+        -0.0007115043699741364,
+        -8.194782630255304e-10
+      ]
+    },
+    {
+      "children": [
+        1
+      ],
+      "name": "spine_03",
+      "rotation": [
+        2.3332076271032065e-09,
+        -2.0219372842689154e-09,
+        -5.551115123125783e-17,
+        1
+      ],
+      "translation": [
+        0.13413934409618378,
+        1.4901161193847656e-08,
+        3.202349496689294e-10
+      ]
+    },
+    {
+      "children": [
+        2
+      ],
+      "name": "spine_02",
+      "rotation": [
+        8.839388665471404e-10,
+        3.472726550768357e-10,
+        0.053499747067689896,
+        0.9985678791999817
+      ],
+      "translation": [
+        0.1924620270729065,
+        0.00557676050812006,
+        -5.219376930654107e-09
+      ]
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "spine_01",
+      "rotation": [
+        9.882317403633878e-13,
+        -4.899256694779197e-11,
+        0.020620157942175865,
+        0.9997873902320862
+      ],
+      "translation": [
+        0.10805690288543701,
+        -0.008908893913030624,
+        -1.279472350290689e-08
+      ]
+    },
+    {
+      "children": [
+        4
+      ],
+      "name": "pelvis",
+      "rotation": [
+        0,
+        -0.7071067690849304,
+        0,
+        0.7071067690849304
+      ],
+      "scale": [
+        1,
+        0.9999999403953552,
+        1
+      ],
+      "translation": [
+        0,
+        0.010561533272266388,
+        0.9675060510635376
+      ]
+    },
+    {
+      "children": [
+        5
+      ],
+      "name": "root",
+      "rotation": [
+        -0.7071067690849304,
+        0,
+        0,
+        0.7071067690849304
+      ]
+    },
+    {
+      "mesh": 0,
+      "name": "SK_Penguin_Crowned_Hat_LOD0",
+      "skin": 0
+    },
+    {
+      "children": [
+        7,
+        6
+      ],
+      "name": "SK_Penguin_Crowned_Hat_LOD0_Skeleton"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Penguin_Coin_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "emissiveTexture": {
+        "index": 2
+      },
+      "name": "MI_PenguinHat_01",
+      "normalTexture": {
+        "index": 3
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 4
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SK_Penguin_Crowned_Hat_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 3,
+            "WEIGHTS_0": 4
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "JOINTS_0": 3,
+                "WEIGHTS_0": 4
+              }
+            }
+          },
+          "indices": 5,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 6,
+            "NORMAL": 7,
+            "TEXCOORD_0": 8,
+            "JOINTS_0": 9,
+            "WEIGHTS_0": 10
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "JOINTS_0": 3,
+                "WEIGHTS_0": 4
+              }
+            }
+          },
+          "indices": 11,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 4
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 5
+        }
+      },
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "b6e8a8232761eb8129d04531.webp",
+      "uri": "../../../textures/webp_1024/b6e8a8232761eb8129d04531.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "0a2b5f3ecedc2bfe3e5ca853.webp",
+      "uri": "../../../textures/webp_1024/0a2b5f3ecedc2bfe3e5ca853.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "d757cc6d6d4e6069645d5208.webp",
+      "uri": "../../../textures/webp_1024/d757cc6d6d4e6069645d5208.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "66c51b52fb257473f4359188.webp",
+      "uri": "../../../textures/webp_1024/66c51b52fb257473f4359188.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "3b2386ea1f8fd81a9e69f9f6.webp",
+      "uri": "../../../textures/webp_1024/3b2386ea1f8fd81a9e69f9f6.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "f64e1d4b9bec0c8cd98512f2.webp",
+      "uri": "../../../textures/webp_1024/f64e1d4b9bec0c8cd98512f2.webp"
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 12,
+      "joints": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "name": "SK_Penguin_Crowned_Hat_LOD0_Skeleton"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 1314,
+      "max": [
+        0.04704733192920685,
+        1.930348515510559,
+        0.10171408951282501
+      ],
+      "min": [
+        -0.03578115999698639,
+        1.8715838193893433,
+        0.07581833004951477
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1314,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1314,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5121,
+      "count": 1314,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5126,
+      "count": 1314,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 5808,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 1073,
+      "max": [
+        0.11877454072237015,
+        1.937312364578247,
+        0.13521963357925415
+      ],
+      "min": [
+        -0.1139775812625885,
+        1.7511835098266602,
+        -0.1562034636735916
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1073,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1073,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5121,
+      "count": 1073,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5126,
+      "count": 1073,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 5520,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 7,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 10508,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 9439,
+      "byteOffset": 10508
+    },
+    {
+      "buffer": 0,
+      "byteLength": 448,
+      "byteOffset": 19948
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 20396,
+      "uri": "model.bin"
+    }
+  ]
+}

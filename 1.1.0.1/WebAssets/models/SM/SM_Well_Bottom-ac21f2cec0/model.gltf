@@ -1,0 +1,585 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Well_Bottom_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Village_Well_v3",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Bucket_2H",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 4
+        }
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Roof_Tiles_02",
+      "normalTexture": {
+        "index": 5
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 6
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Moon_Garou_Rope_01",
+      "normalTexture": {
+        "index": 7
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 8
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Well_Bottom_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3,
+                "TEXCOORD_2": 4
+              }
+            }
+          },
+          "indices": 5,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 6,
+            "NORMAL": 7,
+            "TEXCOORD_0": 8,
+            "TEXCOORD_1": 9,
+            "TEXCOORD_2": 10
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3,
+                "TEXCOORD_2": 4
+              }
+            }
+          },
+          "indices": 11,
+          "material": 1,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13,
+            "TEXCOORD_0": 14,
+            "TEXCOORD_1": 15,
+            "TEXCOORD_2": 16
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3,
+                "TEXCOORD_2": 4
+              }
+            }
+          },
+          "indices": 17,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 18,
+            "NORMAL": 19,
+            "TEXCOORD_0": 20,
+            "TEXCOORD_1": 21,
+            "TEXCOORD_2": 22
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3,
+                "TEXCOORD_2": 4
+              }
+            }
+          },
+          "indices": 23,
+          "material": 2,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 24,
+            "NORMAL": 25,
+            "TEXCOORD_0": 26,
+            "TEXCOORD_1": 27,
+            "TEXCOORD_2": 28
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3,
+                "TEXCOORD_2": 4
+              }
+            }
+          },
+          "indices": 29,
+          "material": 3,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 4
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 5
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 6
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 7
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 8
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "a7bb25bb09033422569e75c2.webp",
+      "uri": "../../../textures/webp_1024/a7bb25bb09033422569e75c2.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "9c6d42e75cf9055add40db4d.webp",
+      "uri": "../../../textures/webp_1024/9c6d42e75cf9055add40db4d.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "541f7114a632959e8fef2e4c.webp",
+      "uri": "../../../textures/webp_1024/541f7114a632959e8fef2e4c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "75791946d26ed1f84b9cd905.webp",
+      "uri": "../../../textures/webp_1024/75791946d26ed1f84b9cd905.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "1d085ba3044c4bf4c2cc1bd6.webp",
+      "uri": "../../../textures/webp_1024/1d085ba3044c4bf4c2cc1bd6.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "207c228bad56466b018afb10.webp",
+      "uri": "../../../textures/webp_1024/207c228bad56466b018afb10.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "8e93860db1b26cb5b1106028.webp",
+      "uri": "../../../textures/webp_1024/8e93860db1b26cb5b1106028.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "9309e12b1d02e7f7de360fa9.webp",
+      "uri": "../../../textures/webp_1024/9309e12b1d02e7f7de360fa9.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "d058e46b369d77650645a8b4.webp",
+      "uri": "../../../textures/webp_1024/d058e46b369d77650645a8b4.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 18793,
+      "max": [
+        2.169433832168579,
+        5.300183296203613,
+        1.3730969429016113
+      ],
+      "min": [
+        -2.021307945251465,
+        -4.792639255523682,
+        -1.4000135660171509
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 18793,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 18793,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 18793,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 18793,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 26739,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 1952,
+      "max": [
+        0.19638170301914215,
+        -4.711122512817383,
+        0.2046213299036026
+      ],
+      "min": [
+        -0.21936096251010895,
+        -5.170038223266602,
+        -0.19490714371204376
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1952,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1952,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 1952,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 1952,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 4962,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 8038,
+      "max": [
+        1.4042750597000122,
+        2.4500808715820312,
+        1.3712522983551025
+      ],
+      "min": [
+        -1.3943217992782593,
+        0.6304845213890076,
+        -1.4156668186187744
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 8038,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 8038,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 8038,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 8038,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 8136,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 3950,
+      "max": [
+        2.0890896320343018,
+        5.3414530754089355,
+        1.3587979078292847
+      ],
+      "min": [
+        -2.0748233795166016,
+        4.050047397613525,
+        -1.3889133930206299
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 3950,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 3950,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 3950,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 3950,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 4872,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 8142,
+      "max": [
+        0.05590367317199707,
+        3.2124528884887695,
+        0.06882336735725403
+      ],
+      "min": [
+        -0.05143477022647858,
+        -4.587357521057129,
+        -0.05693018063902855
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 8142,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 8142,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 8142,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 8142,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 8220,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 128076,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 17040,
+      "byteOffset": 128076
+    },
+    {
+      "buffer": 0,
+      "byteLength": 62358,
+      "byteOffset": 145116
+    },
+    {
+      "buffer": 0,
+      "byteLength": 32595,
+      "byteOffset": 207476
+    },
+    {
+      "buffer": 0,
+      "byteLength": 44638,
+      "byteOffset": 240072
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 284712,
+      "uri": "model.bin"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Warhammer_Elven_2H_01_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "emissiveTexture": {
+        "index": 0
+      },
+      "name": "MI_Warhammer_Elven_2H_01",
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicRoughnessTexture": {
+          "index": 3
+        }
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Warhammer_Elven_2H_01_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3
+              }
+            }
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      },
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "a74206630dd67e63d77d0c2c.webp",
+      "uri": "../../../textures/webp_1024/a74206630dd67e63d77d0c2c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "266ba2a151a3b2373a0bcc2d.webp",
+      "uri": "../../../textures/webp_1024/266ba2a151a3b2373a0bcc2d.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "37a3d546ce457c2355ee1c6e.webp",
+      "uri": "../../../textures/webp_1024/37a3d546ce457c2355ee1c6e.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "615dcbdf43cb72ceaed56f22.webp",
+      "uri": "../../../textures/webp_1024/615dcbdf43cb72ceaed56f22.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 4912,
+      "max": [
+        0.280007541179657,
+        1.2652891874313354,
+        0.12345682084560394
+      ],
+      "min": [
+        -0.280007541179657,
+        -0.27573418617248535,
+        -0.12345682084560394
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 4912,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 4912,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 4912,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 25158,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 44228,
+      "byteOffset": 0
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 44228,
+      "uri": "model.bin"
+    }
+  ]
+}

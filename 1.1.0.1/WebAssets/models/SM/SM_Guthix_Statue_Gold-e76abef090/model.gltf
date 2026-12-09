@@ -1,0 +1,252 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Guthix_Statue_Gold_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Guthix_Statue_Gold_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Guthix_Statue_Gold_02",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Guthix_Statue_Gold_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 7,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "b3c17daea2dbcaa23a69d92c.webp",
+      "uri": "../../../textures/webp_1024/b3c17daea2dbcaa23a69d92c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "618d61cedc8bbbdb3e69278a.webp",
+      "uri": "../../../textures/webp_1024/618d61cedc8bbbdb3e69278a.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "a52f16634a87fb4318552675.webp",
+      "uri": "../../../textures/webp_1024/a52f16634a87fb4318552675.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "af0e5f6d326025458a27b769.webp",
+      "uri": "../../../textures/webp_1024/af0e5f6d326025458a27b769.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 5537,
+      "max": [
+        1.081496000289917,
+        3.4909656047821045,
+        1.0804332494735718
+      ],
+      "min": [
+        -1.2180613279342651,
+        -0.03742428869009018,
+        -1.0807617902755737
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 5537,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 5537,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 18186,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 4289,
+      "max": [
+        0.6616504192352295,
+        3.7078073024749756,
+        0.7435152530670166
+      ],
+      "min": [
+        -1.613664150238037,
+        0.6848640441894531,
+        -0.8020592331886292
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 4289,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 4289,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 20529,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 47080,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 36563,
+      "byteOffset": 47080
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 83644,
+      "uri": "model.bin"
+    }
+  ]
+}

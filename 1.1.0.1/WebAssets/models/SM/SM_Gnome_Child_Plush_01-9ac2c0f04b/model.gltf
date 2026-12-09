@@ -1,0 +1,176 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Gnome_Child_Plush_01_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Gnome_Child_Plush_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Gnome_Child_Plush_01_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3
+              }
+            }
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "02509648538ce9acd9ce2dac.webp",
+      "uri": "../../../textures/webp_1024/02509648538ce9acd9ce2dac.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "f02263c9bd68c4cc1c127e28.webp",
+      "uri": "../../../textures/webp_1024/f02263c9bd68c4cc1c127e28.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "a4c2ebc4eddbd0c6cdf7158c.webp",
+      "uri": "../../../textures/webp_1024/a4c2ebc4eddbd0c6cdf7158c.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 3956,
+      "max": [
+        0.23092611134052277,
+        0.5869735479354858,
+        0.17499147355556488
+      ],
+      "min": [
+        -0.23092611134052277,
+        -0.00470028817653656,
+        -0.19554555416107178
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 3956,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 3956,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 3956,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 19968,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 37011,
+      "byteOffset": 0
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 37012,
+      "uri": "model.bin"
+    }
+  ]
+}

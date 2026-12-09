@@ -1,0 +1,257 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_PR_WindChimes_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_DK_Gold_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "name": "MI_Garou_Log_03_WindMovement",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.800000011920929
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_PR_WindChimes_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 7,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "f51a940f14c1662951426f7a.webp",
+      "uri": "../../../textures/webp_1024/f51a940f14c1662951426f7a.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "33b81f994c436fd2f85d9b18.webp",
+      "uri": "../../../textures/webp_1024/33b81f994c436fd2f85d9b18.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "6927c88129eeef25975d106a.webp",
+      "uri": "../../../textures/webp_1024/6927c88129eeef25975d106a.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "bbab075e76947c68e20f6435.webp",
+      "uri": "../../../textures/webp_1024/bbab075e76947c68e20f6435.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 1264,
+      "max": [
+        0.11384943127632141,
+        0.15483172237873077,
+        0.11323735117912292
+      ],
+      "min": [
+        -0.11384943127632141,
+        -0.0747893825173378,
+        -0.1144615188241005
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1264,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1264,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 5376,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 2820,
+      "max": [
+        0.12102258950471878,
+        0.5095279216766357,
+        0.12102255970239639
+      ],
+      "min": [
+        -0.1210225373506546,
+        -0.5092950463294983,
+        -0.12102255970239639
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2820,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2820,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 9768,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 9416,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 18196,
+      "byteOffset": 9416
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 27612,
+      "uri": "model.bin"
+    }
+  ]
+}

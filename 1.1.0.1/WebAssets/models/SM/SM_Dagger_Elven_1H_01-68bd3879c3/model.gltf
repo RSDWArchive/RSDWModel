@@ -1,0 +1,213 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Dagger_Elven_1H_01_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "emissiveTexture": {
+        "index": 0
+      },
+      "name": "MI_Dagger_Elven_1H_01",
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicRoughnessTexture": {
+          "index": 3
+        }
+      },
+      "alphaCutoff": 0.3333
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Dagger_Elven_1H_01_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "COLOR_0": 4,
+            "COLOR_1": 5
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3,
+                "COLOR_0": 4,
+                "COLOR_1": 5
+              }
+            }
+          },
+          "indices": 6,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      },
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "1916ff72bfe408425ec359fd.webp",
+      "uri": "../../../textures/webp_1024/1916ff72bfe408425ec359fd.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "ea867dbd2da0705848b9e85d.webp",
+      "uri": "../../../textures/webp_1024/ea867dbd2da0705848b9e85d.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "8ed771df1ac3f3e91655d020.webp",
+      "uri": "../../../textures/webp_1024/8ed771df1ac3f3e91655d020.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "6ce2b370fe0bfc7f2b812e58.webp",
+      "uri": "../../../textures/webp_1024/6ce2b370fe0bfc7f2b812e58.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 2984,
+      "max": [
+        0.09517506510019302,
+        0.4500477910041809,
+        0.02693306840956211
+      ],
+      "min": [
+        -0.09517506510019302,
+        -0.13915033638477325,
+        -0.0265708826482296
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2984,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 2984,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 2984,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5121,
+      "count": 2984,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 2984,
+      "normalized": true,
+      "type": "VEC4"
+    },
+    {
+      "componentType": 5123,
+      "count": 15828,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 27539,
+      "byteOffset": 0
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 27540,
+      "uri": "model.bin"
+    }
+  ]
+}

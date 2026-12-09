@@ -1,0 +1,466 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_SaradominTemple_Arch_12x12_02_v2_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_Brickwall_01",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_SaradominTemple_Trim_01",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "name": "MI_SaradominTemple_Unique_Bricks_01",
+      "normalTexture": {
+        "index": 4
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 5
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "emissiveTexture": {
+        "index": 6
+      },
+      "name": "MI_SaradominTemple_Window_01",
+      "normalTexture": {
+        "index": 7
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 8
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_SaradominTemple_Arch_12x12_02_v2_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 7,
+          "material": 1,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 11,
+          "material": 2,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13,
+            "TEXCOORD_0": 14
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          },
+          "indices": 15,
+          "material": 3,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 4
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 5
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 6
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 7
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 8
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "141ea7b8f71b84bfc4bd4a1c.webp",
+      "uri": "../../../textures/webp_1024/141ea7b8f71b84bfc4bd4a1c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "87e2f82e9f73529c9b2efe2d.webp",
+      "uri": "../../../textures/webp_1024/87e2f82e9f73529c9b2efe2d.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "f569016712a4e255d43c722c.webp",
+      "uri": "../../../textures/webp_1024/f569016712a4e255d43c722c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "5a5f9a081e4d6ce4e8732cc1.webp",
+      "uri": "../../../textures/webp_1024/5a5f9a081e4d6ce4e8732cc1.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "24baf76a97b5126750d93153.webp",
+      "uri": "../../../textures/webp_1024/24baf76a97b5126750d93153.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "3ee83f69e2da5a8613fd6cfd.webp",
+      "uri": "../../../textures/webp_1024/3ee83f69e2da5a8613fd6cfd.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "065e83d25c9d71f5b21722d2.webp",
+      "uri": "../../../textures/webp_1024/065e83d25c9d71f5b21722d2.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "aaab46ffba266c4b61e6e737.webp",
+      "uri": "../../../textures/webp_1024/aaab46ffba266c4b61e6e737.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "4cd3ba4e56c3f99efc76b5e9.webp",
+      "uri": "../../../textures/webp_1024/4cd3ba4e56c3f99efc76b5e9.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 163,
+      "max": [
+        0,
+        11.499999046325684,
+        2.2888190187586588e-07
+      ],
+      "min": [
+        -12.00000286102295,
+        1.7722167910960707e-07,
+        -1.9881315231323242
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 163,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 163,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 459,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 4741,
+      "max": [
+        6.103515488575795e-07,
+        9.657362937927246,
+        -1.671889066696167
+      ],
+      "min": [
+        -12.000004768371582,
+        -9.413550287717953e-06,
+        -2.171555519104004
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 4741,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 4741,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 16446,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 813,
+      "max": [
+        -0.5362939238548279,
+        7.98940896987915,
+        -1.6202998161315918
+      ],
+      "min": [
+        -10.96497917175293,
+        0.6374258399009705,
+        -2.019033908843994
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 813,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 813,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 2445,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 14,
+      "max": [
+        -2.0331921577453613,
+        9.304035186767578,
+        -1.549816608428955
+      ],
+      "min": [
+        -10.026298522949219,
+        2.2630209922790527,
+        -1.6896864175796509
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 14,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 14,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 30,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 1642,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 35570,
+      "byteOffset": 1644
+    },
+    {
+      "buffer": 0,
+      "byteLength": 7434,
+      "byteOffset": 37216
+    },
+    {
+      "buffer": 0,
+      "byteLength": 276,
+      "byteOffset": 44652
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 44928,
+      "uri": "model.bin"
+    }
+  ]
+}

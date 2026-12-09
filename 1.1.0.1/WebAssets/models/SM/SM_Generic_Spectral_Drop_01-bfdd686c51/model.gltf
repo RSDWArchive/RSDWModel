@@ -1,0 +1,321 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.0.21",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "EXT_texture_webp"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SM_Generic_Spectral_Drop_01_LOD0"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "MASK",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "emissiveTexture": {
+        "index": 0
+      },
+      "name": "MI_U_MED_Skeleton_Human_01",
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicRoughnessTexture": {
+          "index": 3
+        }
+      },
+      "alphaCutoff": 0.3333
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "emissiveTexture": {
+        "index": 4
+      },
+      "name": "MI_Generic_Spectral_Drop_01",
+      "normalTexture": {
+        "index": 5
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 6
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7200000286102295
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_Generic_Spectral_Drop_01_LOD0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3
+              }
+            }
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7,
+            "TEXCOORD_1": 8
+          },
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2,
+                "TEXCOORD_1": 3
+              }
+            }
+          },
+          "indices": 9,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 4
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 5
+        }
+      },
+      "sampler": 0
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 6
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/webp",
+      "name": "37105aee038a7e137fbeb434.webp",
+      "uri": "../../../textures/webp_1024/37105aee038a7e137fbeb434.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "5b1e3cab72b6104f4673cd0c.webp",
+      "uri": "../../../textures/webp_1024/5b1e3cab72b6104f4673cd0c.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "7620d7182cb86c33c62adcf6.webp",
+      "uri": "../../../textures/webp_1024/7620d7182cb86c33c62adcf6.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "7799e8e29541afb060056244.webp",
+      "uri": "../../../textures/webp_1024/7799e8e29541afb060056244.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "065e83d25c9d71f5b21722d2.webp",
+      "uri": "../../../textures/webp_1024/065e83d25c9d71f5b21722d2.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "650bc31f2623b5b37db17e66.webp",
+      "uri": "../../../textures/webp_1024/650bc31f2623b5b37db17e66.webp"
+    },
+    {
+      "mimeType": "image/webp",
+      "name": "c5e3ea13634886fed7de0235.webp",
+      "uri": "../../../textures/webp_1024/c5e3ea13634886fed7de0235.webp"
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5126,
+      "count": 1898,
+      "max": [
+        0.17993173003196716,
+        0.34128838777542114,
+        0.17231214046478271
+      ],
+      "min": [
+        -0.1418020874261856,
+        0.04442599415779114,
+        -0.197674959897995
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1898,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 1898,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 1898,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 9234,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 547,
+      "max": [
+        0.26394835114479065,
+        0.3737200200557709,
+        0.29604220390319824
+      ],
+      "min": [
+        -0.27696022391319275,
+        -0.0034195780754089355,
+        -0.21856749057769775
+      ],
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 547,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 547,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5126,
+      "count": 547,
+      "type": "VEC2"
+    },
+    {
+      "componentType": 5123,
+      "count": 2646,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 19954,
+      "byteOffset": 0
+    },
+    {
+      "buffer": 0,
+      "byteLength": 6282,
+      "byteOffset": 19956
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 26240,
+      "uri": "model.bin"
+    }
+  ]
+}
